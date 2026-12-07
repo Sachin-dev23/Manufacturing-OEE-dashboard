@@ -12,10 +12,10 @@ By transforming raw machine logs and shift schedules into actionable insights, t
 ## 🚀 Key Features & Visuals
 
 The report follows a proven structural drill-down layout:
-*   **Executive KPI Banner:** Real-time visibility into **OEE %**, **Availability %**, **Performance %**, and **Quality %** with Week-over-Week (WoW) delta tracking.
-*   **Machine wise downtime :** Machine wise downtime is critical for OEE calculations.
-*   **produced qty and defect items :made line and bar graph for produced qty and defect qty material wise.
-*   **Added month wise interactive slicers for more engage
+*   Executive KPI Banner:** Real-time visibility into **OEE %**, **Availability %**, **Performance %**, and **Quality %** with Week-over-Week (WoW) delta tracking.
+*   Machine wise downtime :** Machine wise downtime is critical for OEE calculations.
+*   Produced qty and defect items :made line and bar graph for produced qty and defect qty material wise.
+*   Added month wise interactive slicers for more engage
 
 
 ---
