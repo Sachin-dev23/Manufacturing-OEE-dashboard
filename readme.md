@@ -3,7 +3,7 @@
 # Overall Equipment Effectiveness (OEE) Monitoring Dashboard
 
 ## 📊 Project Overview
-This project delivers an interactive, enterprise-grade **Overall Equipment Effectiveness (OEE)** analytics solution built in **Microsoft Power BI**. The dashboard connects directly to manufacturing execution data to track, break down, and optimize factory floor productivity across three core pillars: **Availability**, **Performance**, and **Quality**.
+This project delivers an interactive, enterprise-grade Overall Equipment Effectiveness (OEE)** analytics solution built in Microsoft Power BI. The dashboard connects directly to manufacturing execution data to track, break down, and optimize factory floor productivity across three core pillars: Availability, Performance, and **Quality**.
 
 By transforming raw machine logs and shift schedules into actionable insights, this tool enables plant managers, maintenance teams, and executives to pinpoint the root causes of capacity loss and apply the **80/20 rule** to eliminate structural downtime.
 
